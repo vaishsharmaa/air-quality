@@ -2,6 +2,12 @@
 
 An interactive dashboard that analyses how air quality changes over time in Indian cities, built with Python, Pandas, Matplotlib and Streamlit.
 
+## Live Demo
+
+Explore the dashboard here:
+
+[**Launch Sawachta Air Dashboard**](https://sawachtaair.streamlit.app/)
+
 ## Dataset
 - Air Quality Data in India (2015-2020), from Kaggle (by Rohan Rao)
 - Originally published by the Central Pollution Control Board (CPCB), India
