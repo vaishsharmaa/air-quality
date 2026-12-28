@@ -18,8 +18,6 @@ Analyzing how air quality changes over time in Indian cities using Python, Panda
 ## Tools
 Python, Pandas, Matplotlib, Streamlit
 
-## Status
-In progress. Deadline: Nov 10.
 # Air Quality Analysis Dashboard
 
 An interactive dashboard that analyses how air quality changes over time in Indian cities, built with Python, Pandas, Matplotlib and Streamlit.
@@ -37,8 +35,6 @@ An interactive dashboard that analyses how air quality changes over time in Indi
 - Monthly and weekday patterns
 - Sidebar filters for cities and date range
 
-## Screenshots
-![High days](screenshots/high_days_delhi.png)
 
 ## How to run
 1. Install Python 3.13 or newer
@@ -50,11 +46,6 @@ An interactive dashboard that analyses how air quality changes over time in Indi
 2. Analysed it with Pandas groupby and rolling averages
 3. Plotted with Matplotlib and put everything in Streamlit
 
-## Key findings
-- ___ (e.g. AQI is highest in winter months in ___)
-- ___ (e.g. ___ has the highest average AQI, ___ the lowest)
-- ___ (e.g. weekday differences are small)
-
 ## Limitations
 - Some cities have fewer records or shorter date ranges, so averages are not perfectly comparable
 - Many early rows have missing AQI and PM values
@@ -63,3 +54,5 @@ An interactive dashboard that analyses how air quality changes over time in Indi
 
 ## Author
 Vaishnavi Sharma, B.Tech CSE
+
+[def]: image.png
