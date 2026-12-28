@@ -92,9 +92,9 @@ with tab4:
         high = c[c["AQI"]>threshold]
 
         col1, col2, col3 = st.columns(3)
-        col1.metrics("Threshold AQI", f"{threshold:.0f}")
-        col2.metrics("High days", len(high))
-        col3.metrics("Share of days", f"{100 *len(high)/len(c):.1f}%")
+        col1.metric("Threshold AQI", f"{threshold:.0f}")
+        col2.metric("High days", len(high))
+        col3.metric("Share of days", f"{100 *len(high)/len(c):.1f}%")
         fig, ax = plt.subplots(figsize=(12,5))
         ax.plot(c["Date"], c["AQI"], linewidth=0.8, label="Daily AQI")
         ax.axhline(threshold, color="orange", linestyle="--", label="Threshold")
