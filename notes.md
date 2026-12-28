@@ -75,3 +75,8 @@ max       2049.000000
 - Built first Streamlit app (app.py) with city selector, summary metrics and AQI chart
 - Run with: python -m streamlit run app.py
 - Used st.cache_data so the CSV loads once
+
+## Nov 10-11
+- Added multi-city selector, date range filter and tabs to app.py
+- Added High days tab (mean + k std, slider) and Patterns tab (month / weekday)
+- Empty selections show warnings instead of errors
